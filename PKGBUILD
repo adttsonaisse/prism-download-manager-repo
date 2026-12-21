@@ -25,14 +25,14 @@ conflicts=('prism-download-manager')
 options=('!strip' '!debug')
 noextract=("prism-${pkgver}-amd64.deb")
 source=(
-  "prism-${pkgver}-amd64.deb::https://github.com/FortoGraphy/prism-download-manager/releases/download/v${pkgver}/Prism_${pkgver}_amd64.deb"
-  "LICENSE-${pkgver}::https://raw.githubusercontent.com/FortoGraphy/prism-download-manager/v${pkgver}/LICENSE"
-  "README-${pkgver}.md::https://raw.githubusercontent.com/FortoGraphy/prism-download-manager/v${pkgver}/README.md"
+  "prism-${pkgver}-amd64.deb::https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.2/Prism_1.4.2_amd64.deb"
+  "LICENSE-${pkgver}::https://raw.githubusercontent.com/FortoGraphy/prism-download-manager/v1.4.2/LICENSE"
+  "README-${pkgver}.md::https://raw.githubusercontent.com/FortoGraphy/prism-download-manager/v1.4.2/README.md"
 )
 sha256sums=(
-  'SKIP'
-  'SKIP'
-  'SKIP'
+  'ff680f562a75ec375b9365937344f966973e7b9c872e75bdb880e799f9234066'
+  '25a36f52335b77308ed7ed587d1b70e074e1757d997686ef6eb936952c5da956'
+  'fac4b9b64b882d101f9484f7629bba10cd8b3fc528e261e783564a5c29cde2c7'
 )
 
 package() {
