@@ -109,15 +109,17 @@ jobs:
           python3 - <<'PY'
           import os, re
           from pathlib import Path
+          pv = "$" + "{pkgver}"
+          pn = "$" + "{_pkgname}"
           p = Path("PKGBUILD")
           t = p.read_text(encoding="utf-8")
           t = re.sub(r"^pkgver=.*$", f"pkgver={os.environ['VERSION']}", t, count=1, flags=re.M)
           t = re.sub(r"^pkgrel=.*$", "pkgrel=1", t, count=1, flags=re.M)
           src = (
               "source=(\n"
-              f'  "prism-${{pkgver}}-amd64.deb::{os.environ["URL"]}"\n'
-              f'  "LICENSE-${{pkgver}}::{os.environ["LIC_URL"]}"\n'
-              f'  "README-${{pkgver}}.md::{os.environ["README_URL"]}"\n'
+              f'  "prism-{pv}-amd64.deb::{os.environ["URL"]}"\n'
+              f'  "LICENSE-{pv}::{os.environ["LIC_URL"]}"\n'
+              f'  "README-{pv}.md::{os.environ["README_URL"]}"\n'
               ")"
           )
           sums = (
